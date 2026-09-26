@@ -1,0 +1,34 @@
+# macOS metadata
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+
+# Max/MSP and Max for Live temporary, backup, cache and autosave files
+*.maxpat~
+*.amxd~
+*.maxproj~
+*.maxbackup
+*.maxbak
+*.autosave
+.autosave/
+.max/
+cache/
+Caches/
+#*#
+
+# Editor and general temporary files
+*~
+*.swp
+*.swo
+*.tmp
+*.temp
+*.bak
+.idea/workspace.xml
+
+# JavaScript tooling output, if introduced later
+node_modules/
+npm-debug.log*
+
+# Generated distribution archive; source and every device revision are tracked
+/Robo MIDI Delay.zip
