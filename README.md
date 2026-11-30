@@ -6,6 +6,12 @@ Experimental Max for Live tools built for controlling custom mechanical instrume
 >
 > These devices are preserved as active research and performance tools. They are not production-ready, and they should be tested carefully with the target hardware before use.
 
+## Interface preview
+
+![Robo MIDI Delay v6 interface](docs/robo-midi-delay-v6-gui.png)
+
+*Robo MIDI Delay v6 dark interface, rendered from the device's presentation geometry and styling.*
+
 ## Robo MIDI Delay
 
 Realtime MIDI delay designed for mechanical percussion, glockenspiel and related electromechanical instruments.

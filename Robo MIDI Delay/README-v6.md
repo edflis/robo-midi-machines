@@ -2,6 +2,10 @@
 
 v6 adds note-triggered, per-voice Feedback Randomization while preserving the complete v5 timing, rate, pitch, gate, velocity, LFO, ownership, theme and safety behavior. v5 remains independent and unchanged.
 
+![Robo MIDI Delay v6 interface](../docs/robo-midi-delay-v6-gui.png)
+
+*Dark interface preview rendered from the v6 presentation geometry and styling.*
+
 ## Feedback Random
 
 The compact `FEEDBACK RANDOM` subsection sits in MAIN beside the full-size Feedback control:
